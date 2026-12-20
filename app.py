@@ -109,7 +109,7 @@ threshold = st.sidebar.slider(
     "Evening-before alert threshold",
     min_value=0.10,
     max_value=0.90,
-    value=0.40,
+    value=0.30,
     step=0.05,
     help="Flags peak overload risk when predicted probability ≥ threshold. "
          "0.40–0.45 balances high recall with manageable false alarms.",
